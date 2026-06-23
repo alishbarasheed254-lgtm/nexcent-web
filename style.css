@@ -4,6 +4,14 @@
     --greencolor :#4CAF4F;
 
 }
+@font-face {
+    font-family: "inter";
+    src: url("./fonts/semi.ttf");
+}
+
+
+
+
 .blackcolor{
 color: var(--primary) !important;
 }
@@ -18,4 +26,10 @@ color: var(white) !important;
 }
 .bgGreen :hover{
     background-color: var(--greencolor) !important;
+}
+.textgreen{
+    color: var(--greencolor);
+}
+.textgreen :hover{
+    color:var(--greencolor);
 }
