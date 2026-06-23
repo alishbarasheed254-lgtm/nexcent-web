@@ -7,6 +7,15 @@
 .blackcolor{
 color: var(--primary) !important;
 }
-.textgreen{
-    color: var(--greencolor);
+/* .textwhite{
+    color: var(white) !important;
+}
+.textwhite :hover{
+color: var(white) !important;
+} */
+.bgGreen{
+    background-color: var(--greencolor) !important;
+}
+.bgGreen :hover{
+    background-color: var(--greencolor) !important;
 }
