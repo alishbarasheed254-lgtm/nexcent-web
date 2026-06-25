@@ -5,12 +5,15 @@
 
 }
 @font-face {
-    font-family: "inter";
-    src: url("./fonts/semi.ttf");
+    font-family: "Inter";
+    src: url("./fonts/Inter_18pt-SemiBold.ttf");
 }
 
 
+.bg-hero{
+    background-color: #F5F7FA;
 
+}
 
 .blackcolor{
 color: var(--primary) !important;
@@ -28,8 +31,38 @@ color: var(white) !important;
     background-color: var(--greencolor) !important;
 }
 .textgreen{
-    color: var(--greencolor);
+    color: var(--greencolor) !important;
 }
 .textgreen :hover{
-    color:var(--greencolor);
+    color:var(--greencolor) !important;
+}
+.font{
+    font-family: Inter;
+}
+.customGap{
+    gap: 100px;
+}
+.customShadow{
+    box-shadow: 0px  1.39px 2.78px 0px #ABBEDI33;
+}
+.textGreen{
+    color: var( #4CAF4F;
+);
+  
+}
+.footer{
+    background-color: #263238;
+
+}
+.distribute{
+    width: 30%;
+}
+.h5{
+text-decoration: none;
+}
+.footer-grey{
+    background-color: #515b60 !important;
+}
+.footer-grey ::placeholder{
+    color: white !important;
 }
